@@ -72,7 +72,7 @@ st.set_page_config(
 )
 
 # ============================================================================
-# STYLE CSS PERSONNALISÉ
+# STYLE CSS PERSONNALISÉ - THÈME CLAIR PREMIUM
 # ============================================================================
 
 st.markdown("""
@@ -80,113 +80,211 @@ st.markdown("""
     /* Import Google Fonts */
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
     
-    /* Style général */
+    /* ============================================
+       STYLE GÉNÉRAL - THÈME CLAIR
+       ============================================ */
+    
     .stApp {
         font-family: 'Inter', sans-serif;
+        background-color: #f8f9fa;
+        color: #212529;
     }
     
     /* Headers principaux */
     h1, h2, h3 {
         font-family: 'Inter', sans-serif !important;
         font-weight: 600 !important;
+        color: #1e3a5f !important;
     }
     
-    /* Couleurs personnalisées - Titre gradient */
+    /* Paragraphes et texte */
+    p, li, span {
+        color: #495057 !important;
+    }
+    
+    /* ============================================
+       TITRE AVEC GRADIENT PRÉMIUM
+       ============================================ */
+    
     .title-gradient {
-        background: linear-gradient(135deg, #00cc96 0%, #00b894 100%);
+        background: linear-gradient(135deg, #1e3a5f 0%, #3d5a80 50%, #5c7a9e 100%);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
         font-weight: 700;
     }
     
-    /* Cartes de métriques */
+    /* ============================================
+       CARTES DE MÉTRIQUES - STYLE CLAIR
+       ============================================ */
+    
     .metric-card {
-        background: linear-gradient(135deg, #00cc96 0%, #00b894 100%);
-        border-radius: 15px;
+        background: linear-gradient(135deg, #1e3a5f 0%, #3d5a80 100%);
+        border-radius: 12px;
         padding: 20px;
         color: white;
-        box-shadow: 0 4px 15px rgba(0, 204, 150, 0.3);
+        box-shadow: 0 4px 20px rgba(30, 58, 95, 0.25);
     }
     
     .metric-card-success {
-        background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
-        border-radius: 15px;
+        background: linear-gradient(135deg, #2d6a4f 0%, #40916c 100%);
+        border-radius: 12px;
         padding: 20px;
         color: white;
-        box-shadow: 0 4px 15px rgba(17, 153, 142, 0.3);
+        box-shadow: 0 4px 20px rgba(45, 106, 79, 0.25);
     }
     
     .metric-card-danger {
-        background: linear-gradient(135deg, #eb3349 0%, #f45c43 100%);
-        border-radius: 15px;
+        background: linear-gradient(135deg, #9d0208 0%, #dc2f02 100%);
+        border-radius: 12px;
         padding: 20px;
         color: white;
-        box-shadow: 0 4px 15px rgba(235, 51, 73, 0.3);
+        box-shadow: 0 4px 20px rgba(157, 2, 8, 0.25);
     }
     
     .metric-card-warning {
-        background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
-        border-radius: 15px;
+        background: linear-gradient(135deg, #f77f00 0%, #fcbf49 100%);
+        border-radius: 12px;
         padding: 20px;
         color: white;
-        box-shadow: 0 4px 15px rgba(240, 147, 251, 0.3);
+        box-shadow: 0 4px 20px rgba(247, 127, 0, 0.25);
     }
     
-    /* Sidebar styling */
+    /* ============================================
+       SIDEBAR - SÉPARATION CLAIRE
+       ============================================ */
+    
     section[data-testid="stSidebar"] {
-        background: linear-gradient(180deg, #0e1117 0%, #161b22 100%);
+        background: linear-gradient(180deg, #e9ecef 0%, #dee2e6 100%);
+        border-right: 3px solid #1e3a5f;
     }
     
-    /* Boutons */
+    /* Style des éléments dans la sidebar */
+    section[data-testid="stSidebar"] h1,
+    section[data-testid="stSidebar"] h2,
+    section[data-testid="stSidebar"] h3,
+    section[data-testid="stSidebar"] h4 {
+        color: #1e3a5f !important;
+    }
+    
+    section[data-testid="stSidebar"] p,
+    section[data-testid="stSidebar"] span,
+    section[data-testid="stSidebar"] label {
+        color: #495057 !important;
+    }
+    
+    /* ============================================
+       CONTENU PRINCIPAL - ZONE BIEN SÉPARÉE
+       ============================================ */
+    
+    /* Main content area */
+    div[data-testid="stMain"] {
+        background-color: #f8f9fa;
+        border-left: 1px solid #dee2e6;
+    }
+    
+    /* ============================================
+       BOUTONS - STYLE MODERNE
+       ============================================ */
+    
     .stButton>button {
-        background: linear-gradient(135deg, #00cc96 0%, #00b894 100%);
+        background: linear-gradient(135deg, #1e3a5f 0%, #3d5a80 100%);
         border: none;
-        border-radius: 10px;
-        padding: 10px 25px;
+        border-radius: 8px;
+        padding: 12px 28px;
         font-weight: 500;
         transition: all 0.3s ease;
+        color: white !important;
     }
     
     .stButton>button:hover {
         transform: translateY(-2px);
-        box-shadow: 0 5px 20px rgba(0, 204, 150, 0.4);
+        box-shadow: 0 6px 25px rgba(30, 58, 95, 0.35);
+        background: linear-gradient(135deg, #3d5a80 0%, #5c7a9e 100%);
     }
     
-    /* Cards */
+    .stButton>button:focus {
+        box-shadow: 0 0 0 3px rgba(30, 58, 95, 0.3);
+    }
+    
+    /* Primary button */
+    .stButton>button[kind="primary"] {
+        background: linear-gradient(135deg, #1e3a5f 0%, #3d5a80 100%);
+    }
+    
+    /* ============================================
+       CARDS - STYLE CLAIR PRÉMIUM
+       ============================================ */
+    
     .custom-card {
         background: white;
-        border-radius: 15px;
+        border-radius: 12px;
         padding: 25px;
-        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
         margin-bottom: 20px;
+        border: 1px solid #e9ecef;
     }
     
-    /* Dark mode card */
     .dark-card {
-        background: #161b22;
-        border-radius: 15px;
+        background: white;
+        border-radius: 12px;
         padding: 25px;
-        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
         margin-bottom: 20px;
+        border: 1px solid #e9ecef;
     }
     
-    /* Info box */
+    /* Style des cards avec bordure premium */
+    .dark-card h1, 
+    .dark-card h2, 
+    .dark-card h3, 
+    .dark-card h4 {
+        color: #1e3a5f !important;
+    }
+    
+    .dark-card p {
+        color: #495057 !important;
+    }
+    
+    /* ============================================
+       BOÎTES D'INFO - STYLES CLAIRS
+       ============================================ */
+    
     .info-box {
-        background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+        background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
         border-radius: 10px;
         padding: 15px;
         margin: 10px 0;
+        border-left: 4px solid #1976d2;
     }
     
-    /* Success box */
     .success-box {
-        background: linear-gradient(135deg, #d4fc79 0%, #96e6a1 100%);
+        background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
         border-radius: 10px;
         padding: 15px;
         margin: 10px 0;
+        border-left: 4px solid #388e3c;
     }
     
-    /* Animation fade-in */
+    .warning-box {
+        background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%);
+        border-radius: 10px;
+        padding: 15px;
+        margin: 10px 0;
+        border-left: 4px solid #f57c00;
+    }
+    
+    .error-box {
+        background: linear-gradient(135deg, #ffebee 0%, #ffcdd2 100%);
+        border-radius: 10px;
+        padding: 15px;
+        margin: 10px 0;
+        border-left: 4px solid #d32f2f;
+    }
+    
+    /* ============================================
+       ANIMATIONS
+       ============================================ */
+    
     @keyframes fadeIn {
         from { opacity: 0; transform: translateY(20px); }
         to { opacity: 1; transform: translateY(0); }
@@ -196,61 +294,220 @@ st.markdown("""
         animation: fadeIn 0.5s ease-out;
     }
     
-    /* Divider styling */
+    /* ============================================
+       SÉPARATEURS VISUELS
+       ============================================ */
+    
     hr {
         margin: 30px 0;
         border: none;
         height: 2px;
-        background: linear-gradient(90deg, #00cc96 0%, #00b894 100%);
+        background: linear-gradient(90deg, #1e3a5f 0%, #3d5a80 50%, #5c7a9e 100%);
     }
     
-    /* Metrics styling */
+    /* ============================================
+       STYLING DES MÉTRIQUES
+       ============================================ */
+    
     [data-testid="stMetricValue"] {
         font-size: 2rem !important;
         font-weight: 700 !important;
+        color: #1e3a5f !important;
     }
     
-    /* Hide Streamlit branding */
-    #MainMenu {visibility: hidden;}
-    footer {visibility: hidden;}
-    header {visibility: hidden;}
-    
-    /* Theme sombre */
-    .stApp {
-        background-color: #0e1117;
-        color: #fafafa;
+    [data-testid="stMetricLabel"] {
+        color: #6c757d !important;
     }
     
-    /* Headers */
-    h1, h2, h3, h4, h5, h6 {
-        color: #00cc96 !important;
-    }
-    
-    /* Sidebar */
-    section[data-testid="stSidebar"] {
-        background-color: #161b22;
-    }
-    
-    /* Cards */
     div.stMetric {
-        background-color: #161b22;
+        background-color: white;
         padding: 15px;
         border-radius: 10px;
-        border: 1px solid #30363d;
+        border: 1px solid #e9ecef;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
     }
     
-    /* Messages */
+    /* ============================================
+       EXPANDERS ET ACCORDÉONS
+       ============================================ */
+    
+    .streamlit-expanderHeader {
+        background-color: white !important;
+        color: #1e3a5f !important;
+        border-radius: 8px !important;
+        border: 1px solid #e9ecef;
+    }
+    
+    .streamlit-expanderHeader:hover {
+        background-color: #f8f9fa !important;
+    }
+    
+    /* ============================================
+       ONGLETS (TABS)
+       ============================================ */
+    
+    .stTabs [data-baseweb="tab-list"] {
+        gap: 8px;
+    }
+    
+    .stTabs [data-baseweb="tab"] {
+        background-color: #e9ecef;
+        border-radius: 8px 8px 0 0;
+        color: #495057;
+        font-weight: 500;
+    }
+    
+    .stTabs [aria-selected="true"] {
+        background-color: #1e3a5f;
+        color: white !important;
+    }
+    
+    /* ============================================
+       MESSAGES ET NOTIFICATIONS
+       ============================================ */
+    
     .stSuccess {
-        background-color: #161b22;
-        border-left: 4px solid #238636;
+        background-color: #d4edda;
+        border-left: 4px solid #28a745;
+        color: #155724;
     }
+    
     .stError {
-        background-color: #161b22;
-        border-left: 4px solid #da3633;
+        background-color: #f8d7da;
+        border-left: 4px solid #dc3545;
+        color: #721c24;
     }
+    
     .stInfo {
-        background-color: #161b22;
-        border-left: 4px solid #58a6ff;
+        background-color: #d1ecf1;
+        border-left: 4px solid #17a2b8;
+        color: #0c5460;
+    }
+    
+    .stWarning {
+        background-color: #fff3cd;
+        border-left: 4px solid #ffc107;
+        color: #856404;
+    }
+    
+    /* ============================================
+       EN-TÊTE DE PAGE
+       ============================================ */
+    
+    header[data-testid="stHeader"] {
+        background-color: white;
+        border-bottom: 2px solid #1e3a5f;
+    }
+    
+    /* ============================================
+       MASQUER LES ÉLÉMENTS STREAMLIT
+       ============================================ */
+    
+    #MainMenu {visibility: hidden;}
+    footer {visibility: hidden;}
+    
+    /* Garder le header mais le rendre discret */
+    header {visibility: visible;}
+    
+    /* ============================================
+       ZONES DE INPUTS
+       ============================================ */
+    
+    .stTextInput>div>div>input,
+    .stNumberInput>div>div>input,
+    .stSelectbox>div>div>div,
+    .stTextArea>div>div>textarea {
+        background-color: white;
+        border: 1px solid #ced4da;
+        border-radius: 6px;
+        color: #212529;
+    }
+    
+    .stTextInput>div>div>input:focus,
+    .stNumberInput>div>div>input:focus,
+    .stSelectbox>div>div>div:focus,
+    .stTextArea>div>div>textarea:focus {
+        border-color: #1e3a5f;
+        box-shadow: 0 0 0 3px rgba(30, 58, 95, 0.15);
+    }
+    
+    /* ============================================
+       RADIO BUTTONS ET CHECKBOXES
+       ============================================ */
+    
+    .stRadio>div>label {
+        color: #495057;
+    }
+    
+    /* ============================================
+       SLIDERS
+       ============================================ */
+    
+    .stSlider [data-baseweb="slider"] {
+        color: #1e3a5f;
+    }
+    
+    /* ============================================
+       TABLES ET DATAframes
+       ============================================ */
+    
+    .stDataFrame {
+        background-color: white;
+        border-radius: 10px;
+        border: 1px solid #e9ecef;
+    }
+    
+    /* ============================================
+       SÉPARATION DES ZONES DE NAVIGATION
+       ============================================ */
+    
+    /* Zone de titre dans la sidebar */
+    div[data-testid="stSidebar"] > div:first-child {
+        border-bottom: 2px solid #1e3a5f;
+        padding-bottom: 15px;
+        margin-bottom: 15px;
+    }
+    
+    /* Section de navigation */
+    div[data-testid="stSidebar"] .stSelectbox {
+        background-color: white;
+        border-radius: 8px;
+        border: 2px solid #1e3a5f;
+        padding: 5px;
+    }
+    
+    /* Zone de contenu principale bien délimitée */
+    .block-container {
+        background-color: #f8f9fa;
+        border-radius: 0;
+        padding: 20px 30px;
+    }
+    
+    /* ============================================
+       STYLES SUPPLÉMENTAIRES
+       ============================================ */
+    
+    /* Lien hypertexte */
+    a {
+        color: #1e3a5f;
+        text-decoration: none;
+    }
+    
+    a:hover {
+        text-decoration: underline;
+    }
+    
+    /* Code blocks */
+    code {
+        background-color: #e9ecef;
+        color: #1e3a5f;
+        padding: 2px 6px;
+        border-radius: 4px;
+    }
+    
+    /* Progress bar */
+    .stProgress > div > div > div > div {
+        background-color: #1e3a5f;
     }
 </style>
 """, unsafe_allow_html=True)
@@ -517,8 +774,8 @@ def create_sidebar():
     """Crée la barre latérale de configuration"""
     
     st.sidebar.markdown("""
-    <div style='text-align: center; padding: 20px 0;'>
-        <h2 style='color: #00cc96; margin: 0;'>⚙️ Configuration</h2>
+    <div style='text-align: center; padding: 20px 0; border-bottom: 2px solid #1e3a5f;'>
+        <h2 style='color: #1e3a5f; margin: 0;'>⚙️ Configuration</h2>
     </div>
     """, unsafe_allow_html=True)
     
@@ -577,9 +834,9 @@ def create_sidebar():
     
     # Informations sur le projet
     st.sidebar.markdown("""
-    <div style='background: rgba(0, 204, 150, 0.1); border-radius: 10px; padding: 15px; border: 1px solid #00cc96;'>
-        <h4 style='color: #00cc96; margin: 0 0 10px 0;'>📋 À propos</h4>
-        <p style='color: #c9d1d9; font-size: 12px; margin: 0;'>
+    <div style='background: rgba(30, 58, 95, 0.08); border-radius: 10px; padding: 15px; border: 2px solid #1e3a5f;'>
+        <h4 style='color: #1e3a5f; margin: 0 0 10px 0;'>📋 À propos</h4>
+        <p style='color: #495057; font-size: 12px; margin: 0;'>
             <b>TP2 IIA S6 2025-2026</b><br>
             Modèles ML d'Ensemble<br>
             Développé par HLDX - Henri Ledoux SAME
@@ -614,36 +871,36 @@ def show_homepage():
     with col1:
         st.markdown("""
         <div class='dark-card' style='text-align: center;'>
-            <h3 style='color: #00cc96;'>📊</h3>
+            <h3 style='color: #1e3a5f;'>📊</h3>
             <h4>Analyse Interactive</h4>
-            <p style='color: #888;'>Visualisez vos données en temps réel</p>
+            <p style='color: #495057;'>Visualisez vos données en temps réel</p>
         </div>
         """, unsafe_allow_html=True)
     
     with col2:
         st.markdown("""
         <div class='dark-card' style='text-align: center;'>
-            <h3 style='color: #00cc96;'>🤖</h3>
+            <h3 style='color: #1e3a5f;'>🤖</h3>
             <h4>ML d'Ensemble</h4>
-            <p style='color: #888;'>Random Forest, Gradient Boosting, Voting</p>
+            <p style='color: #495057;'>Random Forest, Gradient Boosting, Voting</p>
         </div>
         """, unsafe_allow_html=True)
     
     with col3:
         st.markdown("""
         <div class='dark-card' style='text-align: center;'>
-            <h3 style='color: #00cc96;'>📈</h3>
+            <h3 style='color: #1e3a5f;'>📈</h3>
             <h4>Métriques Détaillées</h4>
-            <p style='color: #888;'>Évaluation complète des performances</p>
+            <p style='color: #495057;'>Évaluation complète des performances</p>
         </div>
         """, unsafe_allow_html=True)
     
     with col4:
         st.markdown("""
         <div class='dark-card' style='text-align: center;'>
-            <h3 style='color: #00cc96;'>🔮</h3>
+            <h3 style='color: #1e3a5f;'>🔮</h3>
             <h4>Prédiction</h4>
-            <p style='color: #888;'>Testez avec vos propres données</p>
+            <p style='color: #495057;'>Testez avec vos propres données</p>
         </div>
         """, unsafe_allow_html=True)
     
